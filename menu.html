@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Menu | Thien An Pho</title>
+
+<style>
+body { font-family: Georgia, serif; margin: 0; color: #333; background: #f9f9f9; }
+header { background: #1a1a1a; color: #fff; padding: 1.5rem 0; }
+nav { max-width: 1200px; margin: auto; padding: 0 2rem; display: flex; justify-content: space-between; align-items: center; }
+.logo { display: flex; align-items: center; gap: 1rem; font-size: 1.8rem; font-weight: bold; }
+.logo img { height: 45px; }
+.nav-links { list-style: none; display: flex; gap: 1.5rem; }
+.nav-links a { color: #fff; text-decoration: none; }
+.container { max-width: 1200px; margin: auto; padding: 3rem 2rem; }
+h1 { text-align: center; color: #C73E3A; font-size: 3rem; margin-bottom: 3rem; }
+.menu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem; }
+.menu-category { background: #fff; border-radius: 10px; padding: 2rem; box-shadow: 0 2px 10px rgba(0,0,0,.1); border-top: 4px solid #C73E3A; }
+.menu-category h3 { margin-bottom: 1.5rem; border-bottom: 2px solid #eee; padding-bottom: .5rem; color: #C73E3A; font-size: 1.6rem; }
+.menu-item { margin-bottom: 1.2rem; }
+.menu-item-header { display: flex; justify-content: space-between; font-weight: bold; font-size: 1.1rem; }
+.price { color: #C73E3A; }
+.menu-item p { font-size: .95rem; color: #666; font-style: italic; margin: 0.3rem 0 0; }
+footer { background: #1a1a1a; color: #fff; text-align: center; padding: 2rem; margin-top: 4rem; }
+@media (max-width: 768px) { h1 { font-size: 2.2rem; } }
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<div class="logo">
+<img src="logo.jpg" alt="Thien An Pho">
+Thien An Pho
+</div>
+<ul class="nav-links">
+<li><a href="index.html">Home</a></li>
+<li><a href="menu.html">Menu</a></li>
+<li><a href="index.html#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<div class="container">
+<h1>Our Menu</h1>
+
+<div class="menu-grid">
+
+<!-- APPETIZERS / KHAI VI -->
+<div class="menu-category">
+<h3>🍲 Khai Vi – Appetizers</h3>
+<div class="menu-item">
+<div class="menu-item-header"><span>A1. Cha Gio (2) – Egg Roll</span><span class="price">$6.99</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>A2. Goi Cuon Tom – Shrimp Spring Roll</span><span class="price">$6.99</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>A3. Goi Cuon Thit Nuong – BBQ Pork Rolls</span><span class="price">$7.50</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>A4. Goi Cuon Ga Nuong – Grilled Chicken Rolls</span><span class="price">$7.50</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>A5. Canh Ga Chien – Fried Chicken Wings</span><span class="price">$9.75</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>A6. Canh Ga Chien Cay – Spicy Fried Chicken Wings</span><span class="price">$10.00</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>A7. Tau Hu Rang Muoi – Salted & Peppered Tofu</span><span class="price">$11.25</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>A8. Tom Rang Muoi – Salt & Pepper Shrimp</span><span class="price">$11.95</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>A9. Veggie Spring Roll</span><span class="price">$6.99</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>A10. Chicken on the Stick</span><span class="price">$8.00</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>A11. Pork on the Stick</span><span class="price">$8.00</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>A12. Shrimp Wrap Deep Fried</span><span class="price">$8.25</span></div>
+</div>
+</div>
+
+<!-- PHO -->
+<div class="menu-category">
+<h3>🍜 Pho – Beef Noodle Soup</h3>
+<div class="menu-item">
+<div class="menu-item-header"><span>P1. Pho Dac Biet – Combination Pho</span><span class="price">$16.00</span></div>
+<p>Combination pho</p>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>P2. Pho Tai – Rare Steak Noodle Soup</span><span class="price">$14.50</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>P3. Pho Chin – Brisket Noodle Soup</span><span class="price">$14.50</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>P4. Pho Nam – Flank Noodle Soup</span><span class="price">$14.50</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>P5. Pho Gan – Soft Tendon Noodle Soup</span><span class="price">$14.50</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>P6. Pho Bo Vien – Meatball Noodle Soup</span><span class="price">$14.50</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>P7. Pho Tai Nam – Rare Steak & Flank Noodle Soup</span><span class="price">$14.75</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>P8. Pho Tai Chin – Rare Steak & Brisket Noodle Soup</span><span class="price">$14.75</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>P9. Pho Gan – Rare Steak & Soft Tendon</span><span class="price">$14.75</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>P10. Pho Nam Gan – Flank & Soft Tendon</span><span class="price">$14.75</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>P11. Pho Ga – Chicken Noodle Soup</span><span class="price">$14.50</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>P12. Hu Tieu Do Bien – Seafood Noodle Soup</span><span class="price">$16.24</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>P13. Bun Bo Hue – Special Spicy Lemongrass Beef & Pork Noodle Soup</span><span class="price">$16.00</span></div>
+</div>
+</div>
+
+<!-- COM – RICE PLATES -->
+<div class="menu-category">
+<h3>🍚 Com – Rice Plates</h3>
+<div class="menu-item">
+<div class="menu-item-header"><span>C1. Com Suon Nuong – Grilled Pork Chop with Rice</span><span class="price">$16.20</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>C2. Com Thit Nuong – Grilled Pork with Rice</span><span class="price">$14.75</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>C3. Com Ga Nuong – Grilled Chicken with Rice</span><span class="price">$14.75</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>C4. Com Bo Cuon Hanh – Grilled Beef Roll Onion & Rice</span><span class="price">$15.20</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>C5. Com Tom Nuong – Grilled Shrimp with Rice</span><span class="price">$14.75</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>C6. Com Dac Biet – Combination Rice Plate</span><span class="price">$17.20</span></div>
+<p>A: Pork Chop, Chicken Wings, Egg Roll / B: Grilled Pork, Fried Eggs, Egg Roll</p>
+</div>
+</div>
+
+<!-- BUN – VERMICELLI -->
+<div class="menu-category">
+<h3>🍲 Bun – Vermicelli Noodle Bowl</h3>
+<div class="menu-item">
+<div class="menu-item-header"><span>R1. Bun Dac Biet – Combination over Small Vermicelli</span><span class="price">$17.20</span></div>
+<p>(Grilled Shrimp, Pork, Egg Roll)</p>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>R2. Bun Thit Nuong – Grilled Pork over Small Vermicelli</span><span class="price">$15.20</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>R3. Bun Bo Cuon Hanh Nuong – Grilled Beef Roll Onion over Small Vermicelli</span><span class="price">$15.20</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>R4. Bun Ga Nuong – Grilled Chicken over Small Vermicelli</span><span class="price">$15.20</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>R5. Bun Tom Nuong – Grilled Shrimp over Small Vermicelli</span><span class="price">$15.20</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>R6. Bun Cha Gio – Fried Egg Rolls over Small Vermicelli</span><span class="price">$15.00</span></div>
+</div>
+</div>
+
+<!-- CHEF SPECIAL -->
+<div class="menu-category">
+<h3>🔥 Chef Special</h3>
+<div class="menu-item">
+<div class="menu-item-header"><span>S1. Com Bo Luc Lac – Filet Mignon Cube Steak over Rice</span><span class="price">$18.25</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>S2. Com Tay Cam DB – Combination Prawn, Beef & Chicken Pan Fried & Baked in Clay Pot</span><span class="price">$18.50</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>S3. Com Tom Xao Cary – Shrimp Curry Stir-Fried over Rice</span><span class="price">$18.50</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>S4. Mi Xao Don DB – Crispy Pan Fried Noodles (Combination)</span><span class="price">$18.75</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>S5. Banh Pho Xao DB – Combination Stir-Fried Pho Noodle with Pork, Chicken & Shrimp</span><span class="price">$18.50</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>S6. Hu Tieu Xao Cari Tom – Stir-Fried Rice Noodles with Shrimp & Curry Sauce</span><span class="price">$18.50</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>S7. Com Tom Xao Sa Ot – Shrimp Sauteed with Lemongrass & Chilis</span><span class="price">$18.25</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>S8. Mi Xao Bo Luc Lac – Filet Mignon Steak Stir-Fried Noodle & Garlic Sauce</span><span class="price">$19.50</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>S9. Mi Xao Tom – Shrimp Stir-Fried with Garlic Sauce & Noodles</span><span class="price">$19.75</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>S10. Smokey Beef</span><span class="price">$19.75</span></div>
+</div>
+</div>
+
+<!-- FRIED RICE / NOODLES -->
+<div class="menu-category">
+<h3>🍳 Fried Rice / Noodles</h3>
+<div class="menu-item">
+<div class="menu-item-header"><span>FR1. Com Chien Thap Cam – Combination Fried Rice (Chicken, Shrimp, Pork)</span><span class="price">$15.95</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>FR2. Com Chien Ga – Chicken Fried Rice</span><span class="price">$14.50</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>FR3. Com Chien Tom – Shrimp Fried Rice</span><span class="price">$14.75</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>FR4. Com Chien Thit Heo – Pork Chicken over Fried Rice</span><span class="price">$14.50</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>MR1. Mi Xao Tom – Stir-Fried Egg Noodles with Shrimp</span><span class="price">$15.25</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>MR2. Mi Xao Ga – Stir-Fried Egg Noodles with Chicken</span><span class="price">$15.00</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>MR3. Stir-Fried Egg Noodle with Pork</span><span class="price">$15.00</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>MR4. Combination Stir-Fried Egg Noodle (Pork, Chicken, Shrimp)</span><span class="price">$16.50</span></div>
+</div>
+</div>
+
+<!-- VEGETARIAN -->
+<div class="menu-category">
+<h3>🥗 Vegetarian</h3>
+<div class="menu-item">
+<div class="menu-item-header"><span>V1. Com Tay Cam Chay – Vegetarian Claypot Rice</span><span class="price">$18.50</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>V2. Mi Xao Tofu – Tofu Stir-Fry with Garlic Sauce & Noodles</span><span class="price">$18.50</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>V3. Tofu Xao Cary – Sauteed Tofu with Curry Sauce over Rice</span><span class="price">$17.75</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>V4. Mi Xao Don Chay – Veggie Crispy Pan Fried Noodles</span><span class="price">$18.50</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>V5. Banh Pho Xao Chay – Veggie Pho Noodles Stir-Fried with Tofu & Vegetables</span><span class="price">$18.50</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>V6. Dau Que Xao Toi – String Bean with Garlic Sauce over Rice</span><span class="price">$18.00</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>V7. Ca Tim Xao Toi – Eggplant with Garlic Sauce over Rice</span><span class="price">$18.00</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>V8. Tofu Xao Sa Ot – Tofu Sauteed with Lemongrass & Chili</span><span class="price">$17.75</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>V9. Com Chien Chay – Veggie Fried Rice</span><span class="price">$15.00</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>V10. Mi Xao Chay – Veggie Stir-Fried Egg Noodles</span><span class="price">$18.25</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>V11. Pho Chay – Veggie Pho Noodle Soup with Tofu</span><span class="price">$13.25</span></div>
+</div>
+</div>
+
+<!-- DRINKS -->
+<div class="menu-category">
+<h3>🥤 Drinks – Hot / Cold</h3>
+<div class="menu-item">
+<div class="menu-item-header"><span>D1. Tra Thai – Thai Iced Tea</span><span class="price">$7.50</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>D2. Cafe Sua Da / Nong – Vietnamese Coffee Hot/Cold</span><span class="price">$7.50</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>D3. Cafe Den Da / Nong – Vietnamese Black Coffee Hot/Cold</span><span class="price">$7.50</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>D4. Sinh To Bo – Avocado Smoothie</span><span class="price">$7.50</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>D5. Sinh To Dau – Coconut Strawberry Smoothie</span><span class="price">$7.50</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>D6. Sinh To Mit – Jackfruit Smoothie</span><span class="price">$7.50</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>D7. Sinh To Chuoi – Banana Smoothie</span><span class="price">$7.50</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>D8. Sinh To Xoai – Mango Smoothie</span><span class="price">$7.50</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>D9. Sinh To Tra Xanh – Green Tea Smoothie</span><span class="price">$7.50</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>D10. Sinh To Khoai Mon – Taro Smoothie</span><span class="price">$7.50</span></div>
+</div>
+<div class="menu-item">
+<div class="menu-item-header"><span>D11. Sinh To Dua Mat – Melon Smoothie</span><span class="price">$7.50</span></div>
+</div>
+</div>
+
+</div>
+</div>
+
+<footer>
+<p>&copy; 2026 Thien An Pho. All rights reserved.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thien An Pho - Authentic Vietnamese Cuisine | Harrisonburg, VA</title>
+    <style>
+        * { margin:0; padding:0; box-sizing:border-box; }
+        body { font-family:'Georgia',serif; line-height:1.6; color:#333; background:#f9f9f9; }
+        header { background:linear-gradient(135deg,#1a1a1a 0%,#000 100%); color:white; padding:1.5rem 0; box-shadow:0 2px 10px rgba(0,0,0,0.3); }
+        nav { max-width:1200px; margin:0 auto; padding:0 2rem; display:flex; justify-content:space-between; align-items:center; }
+        .logo { font-size:2rem; font-weight:bold; display:flex; align-items:center; gap:1rem; }
+        .logo img { height:50px; width:auto; object-fit:contain; }
+        .nav-links { display:flex; gap:2rem; list-style:none; }
+        .nav-links a { color:white; text-decoration:none; font-weight:500; transition:opacity 0.3s; }
+        .nav-links a:hover { opacity:0.8; }
+        .hero { 
+            background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)), #C73E3A url('') center/cover no-repeat;
+            color:white; text-align:center; padding:7rem 2rem; 
+        }
+        .hero h1 { font-size:3.5rem; margin-bottom:1rem; text-shadow:2px 2px 6px rgba(0,0,0,0.6); }
+        .hero p { font-size:1.6rem; margin-bottom:2rem; text-shadow:1px 1px 3px rgba(0,0,0,0.5); }
+        .container { max-width:1200px; margin:0 auto; padding:3rem 2rem; }
+        section { margin-bottom:4rem; }
+        h2 { font-size:2.5rem; color:#C73E3A; margin-bottom:2rem; text-align:center; }
+        .about { background:#fff; padding:2.5rem; border-radius:10px; box-shadow:0 2px 12px rgba(0,0,0,0.08); text-align:center; }
+        .about p { font-size:1.15rem; color:#444; max-width:800px; margin:0 auto; }
+        .menu-grid { display:grid; grid-template-columns:repeat(auto-fit, minmax(340px, 1fr)); gap:2rem; }
+        .menu-card { background:#fff; border-radius:10px; overflow:hidden; box-shadow:0 4px 15px rgba(0,0,0,0.1); transition:transform 0.2s; }
+        .menu-card:hover { transform:translateY(-8px); }
+        .menu-card img { width:100%; height:240px; object-fit:cover; }
+        .menu-card-content { padding:1.5rem; }
+        .menu-item-header { display:flex; justify-content:space-between; align-items:baseline; margin-bottom:0.8rem; }
+        .menu-item-header h4 { font-size:1.3rem; color:#1a1a1a; }
+        .price { color:#C73E3A; font-weight:bold; font-size:1.25rem; }
+        .menu-card p { color:#555; font-size:0.98rem; }
+        .cta-button { display:block; width:220px; margin:2.5rem auto 0; padding:1rem 2rem; background:#C73E3A; color:white; text-align:center; text-decoration:none; border-radius:6px; font-weight:bold; font-size:1.1rem; transition:background 0.3s; }
+        .cta-button:hover { background:#a32d2d; }
+        .contact-info { background:#fff; padding:3rem; border-radius:10px; text-align:center; box-shadow:0 2px 12px rgba(0,0,0,0.08); }
+        .contact-details { display:grid; grid-template-columns:repeat(auto-fit, minmax(220px,1fr)); gap:2rem; margin-top:2rem; }
+        .contact-item h4 { color:#C73E3A; margin-bottom:0.6rem; }
+        footer { background:#1a1a1a; color:white; text-align:center; padding:2rem; }
+        @media (max-width:768px) {
+            .hero h1 { font-size:2.6rem; }
+            .hero { padding:5rem 1.5rem; }
+        }
+
+        .hero {
+    background: linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+                url('images/hero-bg.jpg') center/cover no-repeat;
+    color: white;
+    text-align: center;
+    padding: 7rem 2rem;
+}
+    </style>
+</head>
+<body>
+
+<header>
+    <nav>
+        <div class="logo">
+            <img src="logo.jpg" alt="Thien An Pho Logo">
+            Thien An Pho
+        </div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Welcome to Thien An Pho</h1>
+    <p>Authentic Vietnamese Pho & Home-Style Dishes in Harrisonburg, VA</p>
+</section>
+
+<div class="container">
+
+    <section class="about">
+        <h2>About Us</h2>
+        <p>Established in October 2019, Thien An Pho is Harrisonburg's newest Vietnamese restaurant, bringing authentic flavors from Vietnam using fresh ingredients and family recipes. We specialize in Vietnamese beef noodle soup (Pho) and other traditional dishes, served with a smile. With a 4.9/5 rating on Tripadvisor, we're proud to be a local favorite!</p>
+    </section>
+
+    <section id="menu">
+        <h2>Signature Dishes</h2>
+        <div class="menu-grid">
+
+            <div class="menu-card">
+                <img src="images/hero-bg.jpg" alt="Rare Steak Pho">
+                <div class="menu-card-content">
+                    <div class="menu-item-header">
+                        <h4>Pho Dac Biet</h4>
+                        <span class="price">$16.00</span>
+                    </div>
+                    <p>Rare steak noodle soup – tender beef slices in fragrant broth with fresh herbs.</p>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/IMG_0660.jpeg" alt="Special Spicy Beef Noodle Soup">
+                <div class="menu-card-content">
+                    <div class="menu-item-header">
+                        <h4>Bun Bo Hue</h4>
+                        <span class="price">$16.00</span>
+                    </div>
+                    <p>Special spicy lemongrass beef & pork noodle soup – rich, bold, and full of fresh herbs.</p>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/IMG_0732.jpeg" alt="Grilled Pork with Rice">
+                <div class="menu-card-content">
+                    <div class="menu-item-header">
+                        <h4>Com Thit Nuong</h4>
+                        <span class="price">$14.75</span>
+                    </div>
+                    <p>Grilled pork, fried eggs, fresh vegetables, rice and house sauce – a customer favorite.</p>
+                </div>
+            </div>
+
+            <div class="menu-card">
+                <img src="images/IMG_0719.jpeg" alt="Filet Mignon Stir-Fried Noodles">
+                <div class="menu-card-content">
+                    <div class="menu-item-header">
+                        <h4>Mi Toi Xao Bo Luc Lac</h4>
+                        <span class="price">$19.50</span>
+                    </div>
+                    <p>Filet Mignon Steak Stir-Fried Noodle and Garlic Sauce</p>
+                </div>
+            </div>
+
+
+            <div class="menu-card">
+                <img src="images/IMG_0884.jpeg" alt="Grilled Chicken Vermicelli">
+                <div class="menu-card-content">
+                    <div class="menu-item-header">
+                        <h4>Bun Ga Nuong</h4>
+                        <span class="price">$15.20</span>
+                    </div>
+                    <p>Grilled chicken over vermicelli with fresh veggies, herbs, peanuts and fish sauce.</p>
+                </div>
+            </div>
+
+
+            <div class="menu-card">
+                <img src="images/Photoroom_20250208_170929.JPG" alt="Strawberry Smoothie">
+                <div class="menu-card-content">
+                    <div class="menu-item-header">
+                        <h4>Sinh To Dau</h4>
+                        <span class="price">$7.50</span>
+                    </div>
+                    <p>Coconut Strawberry Smoothie</p>
+                </div>
+            </div>
+
+        </div>
+        <a href="menu.html" class="cta-button">View Full Menu</a>
+    </section>
+
+    <section id="contact" class="contact-info">
+        <h3>Visit Us</h3>
+        <p style="margin:1rem 0 2rem; color:#666; font-size:1.1rem;">✨ Gluten-free options | Free Delivery | Takeout & Dine-in</p>
+        <div class="contact-details">
+            <div class="contact-item">
+                <h4>📍 Location</h4>
+                <p>227 Burgess Road<br>Harrisonburg, VA 22801</p>
+            </div>
+            <div class="contact-item">
+                <h4>📞 Phone</h4>
+                <p>(540) 432-5555</p>
+            </div>
+            <div class="contact-item">
+                <h4>🕐 Hours</h4>
+                <p>Mon-Thurs: 10am - 9pm<br>Fri-Sat: 10am - 9:30pm<br>Sunday: 10am - 9pm</p>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+<footer>
+    <p>&copy; 2026 Thien An Pho (House of Noodle) | Harrisonburg, Virginia | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
